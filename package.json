@@ -1,0 +1,28 @@
+{
+	"name": "twitter_like",
+	"version": "1.0.0",
+	"description": "",
+	"homepage": "https://github.com/nicoraget/twitter_like#readme",
+	"bugs": {
+		"url": "https://github.com/nicoraget/twitter_like/issues"
+	},
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/nicoraget/twitter_like.git"
+	},
+	"license": "ISC",
+	"author": "",
+	"type": "commonjs",
+	"main": "app.js",
+	"scripts": {
+		"start": "nodemon app.js",
+		"test": "echo \"Error: no test specified\" && exit 1"
+	},
+	"dependencies": {
+		"bootstrap": "^5.3.8",
+		"express": "^5.2.1",
+		"morgan": "^1.11.0",
+		"nodemon": "^3.1.14",
+		"pug": "^3.0.4"
+	}
+}
